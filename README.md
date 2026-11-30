@@ -10,15 +10,7 @@
     # jpegrw
       # a  program in the starter repository (mandel) has been provided that features a command line interface which allows 
       # adjustment of various parameters and will then generate a Mandelbrot set visualization and save it to a jpeg file. 
-  # b. How to build the program
-    # Lab11
-      # 
-    # mandel
-      # 
-    # jpegrw
-      # 
-      
-  # c. How to run the program – available command-line options
+  # b. How to run the program – available command-line options
     # Lab11
       #  gcc Lab11.c -o Lab11 -lm
       # time ./Lab11 Number_Processors
