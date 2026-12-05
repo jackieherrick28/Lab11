@@ -1,4 +1,4 @@
-# Lab11
+# Lab11 
 # By: Jackie Herrick
 # Date: 11/05/26 
   # a. Overview 
@@ -21,3 +21,12 @@
     # jpegrw
       # gcc -o mandel mandel.c  jpegrw.c -ljpeg
       # ./mandel
+# Lab12
+# By: Jackie Herrick
+# Date: 12/05/26
+  # a. A brief overview of your implementation of multiple threads.
+  # b. The table described above.
+  # c. A brief discussion of your results. Answer the following questions:
+  # i. Which technique seemed to impact runtime more – multithreading or multiprocessing. Why do
+  # you think that is?
+  # ii. Was there a “sweet spot” where optimal (minimal) runtime was achieved?
