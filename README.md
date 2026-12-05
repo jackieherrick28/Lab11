@@ -31,7 +31,7 @@
     # jpegrw
       # gcc -o mandel mandel.c  jpegrw.c -ljpeg
       # ./mandel# Lab11 
-      
+# Lab11
 # By: Jackie Herrick
 # Date: 11/05/26 
   # a. Overview 
