@@ -1,13 +1,13 @@
 /**************************************************************************************************************************************
-* Filename: Lab12.c
+* Filename: Lab11.c
 * Class: CPE 2600 121
 * Description: A program in the starter repository (mandel) has been provided that features a command line interface which allows 
 *              adjustment of various parameters and will then generate a Mandelbrot set visualization and save it to a jpeg file. 
 * Author: Jackie Herrick
 * Date: 11/14/26
 * h
-* gcc Lab12.c -o Lab12 -lm
-* ./Lab12 Number_Processors Number_Threads
+* gcc Lab11.c -o Lab11 -lm
+* ./Lab11 Number_Processors Number_Threads
 * ffmpeg -framerate 10 -i frame%03d.jpg -c:v libx264 -pix_fmt yuv420p mandel.mp4
 **************************************************************************************************************************************/#include <stdio.h>
 #include <stdlib.h>
@@ -20,10 +20,6 @@
 
 #define FRAMES 50 // 50 frame as defined in Lab document
 double s = 1;
-
-
-
-
 
 int main(int argc, char *argv[])
 {
