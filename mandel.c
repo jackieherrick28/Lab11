@@ -20,7 +20,7 @@
 // local routines
 static int iteration_to_color( int i, int max );
 static int iterations_at_point( double x, double y, int max );
-static void compute_image( imgRawImage *img, double xmin, double xmax, double ymin, double ymax, int max );
+static void compute_image(imgRawImage *img, double xmin, double xmax, double ymin, double ymax, int max);
 static void show_help();
 
 
@@ -38,6 +38,8 @@ int main( int argc, char *argv[] )
 	int image_width = 1000;
 	int image_height = 1000;
 	int max = 1000;
+
+	
 
 	// For each command line argument given,
 	// override the appropriate configuration value.
