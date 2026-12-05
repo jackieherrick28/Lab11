@@ -1,3 +1,36 @@
+# Lab12
+# By: Jackie Herrick
+# Date: 12/05/26
+  # a. A brief overview of your implementation of multiple threads.
+    # ThreadData 
+      # struct to store the coordinates. When the rows start and end.
+    # compute_image() 
+      # Divides the image into sections based on the number of threads
+    # pthread_create()
+      # creates the threads and executes thread_func()
+    #pthread_join() waits for the threads to finish before continuing. 
+  # b. The table described above.
+  
+  # c. A brief discussion of your results. Answer the following questions:
+    # i. Which technique seemed to impact runtime more – multithreading or multiprocessing. Why do
+    # you think that is?
+      # Multiprocessing seems to impact runtime more than Multithreading. 
+      # The reason this seems to be the case is that Multiprocessing runs on separate processes across multiple CPUs. 
+      # Multithreading shares the same memory within one process. 
+      
+    # ii. Was there a “sweet spot” where optimal (minimal) runtime was achieved?
+    
+  # d. How to run the program – available command-line options
+    # Lab11
+      #  gcc Lab11.c -o Lab11 -lm
+      # time ./Lab11 Number_Processors Number_Threads
+      # ffmpeg -i mandel%d.jpg mandel.mpg
+      # i = frames per seconds
+    # mandel
+      # gcc -o mandel mandel.c  jpegrw -ljpeg
+    # jpegrw
+      # gcc -o mandel mandel.c  jpegrw.c -ljpeg
+      # ./mandel# Lab11 
 # Lab11
 # By: Jackie Herrick
 # Date: 11/05/26 

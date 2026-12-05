@@ -5,9 +5,9 @@
 *              adjustment of various parameters and will then generate a Mandelbrot set visualization and save it to a jpeg file. 
 * Author: Jackie Herrick
 * Date: 11/14/26
-*
+* h
 * gcc Lab11.c -o Lab11 -lm
-* ./Lab11 Number_Processors
+* ./Lab11 Number_Processors Number_Threads
 * ffmpeg -framerate 10 -i frame%03d.jpg -c:v libx264 -pix_fmt yuv420p mandel.mp4
 **************************************************************************************************************************************/#include <stdio.h>
 #include <stdlib.h>
@@ -16,22 +16,25 @@
 #include <sys/wait.h>
 #include <getopt.h>
 #include <math.h>
+#include <pthread.h>
 
 #define FRAMES 50 // 50 frame as defined in Lab document
 double s = 1;
+
 int main(int argc, char *argv[])
 {
     int max_process = 1; //default number of processors is 1
+    int max_tread = 1; //default number of threads is 1
     int active = 0; //tracks the processor being used
     int frame = 0; // Keeps track of what frame we are on.
-
     //User inputs number of processes and checks if there there is a number
-    if(argc < 2)
+    if(argc < 3)
     {
-        fprintf(stderr, "Usage %s number of processes\n",argv[0]);
+        fprintf(stderr, "Usage %s number of processes and number of threads\n",argv[0]);
         return 1;
     }
     max_process = atoi(argv[1]);
+    max_tread = atoi(argv[2]);
 
     //Checks if the Processes are between 1 to 50 per Lab document
     if(max_process < 1 || max_process > FRAMES)
