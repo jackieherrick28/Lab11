@@ -1,6 +1,6 @@
 # Lab12
 # By: Jackie Herrick
-# Date: 12/05/26
+# Date: 12/07/26
   # a. A brief overview of your implementation of multiple threads.
     # ThreadData 
       # struct to store the coordinates. When the rows start and end.
