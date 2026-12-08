@@ -10,14 +10,6 @@
       # creates the threads and executes thread_func()
     #pthread_join() waits for the threads to finish before continuing. 
   # b. The table described above.
-    #--------------------- Processor Vs Treads	------------------
-	  #       |    1    |   2	    |     5	    |     10	 |    20   |
-    # | 1	  | 02:54.9	| 02:29.0	| 2:18.228s	| 2:13.864 | 02:12.1 |
-    # | 2	  | 01:28.8	| 01:11.6	| 01:13.2	  | 01:14.1	 | 01:12.3 |
-    # | 5	  | 00:42.1	| 00:40.5	| 00:40.6	  | 00:40.7	 | 00:40.8 |
-    # | 10  |	00:28.6	| 00:28.8	| 00:27.9	  | 00:28.4	 | 00:30.2 |
-    # | 20	| 00:27.6	| 00:25.8	| 00:25.8	  | 00:26.6	 | 00:27.1 |
-    # | 50	| 00:25.5	| 00:26.4	| 00:30.2	  | 0:30.670 | 00:26.4 |
 <img width="577" height="233" alt="image" src="https://github.com/user-attachments/assets/c91e718c-eca9-4360-be75-9a63d1881d17" />
 
   # c. A brief discussion of your results. Answer the following questions:
