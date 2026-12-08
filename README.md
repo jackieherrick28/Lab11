@@ -28,7 +28,7 @@
       # Multithreading shares the same memory within one process. 
       
     # ii. Was there a “sweet spot” where optimal (minimal) runtime was achieved?
-    
+    	# The sweet spot is 20 Processors and 2 to 5 Threads to get optimal runtime speed ~00:25s
   # d. How to run the program – available command-line options
     # Lab11
       #  gcc Lab11.c -o Lab11 -lm
