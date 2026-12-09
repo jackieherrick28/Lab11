@@ -1,3 +1,10 @@
+
+/*************************************************************************************************************
+* File: compute_image.c
+* Author: Jackie Herrick
+* Date: 12/09\26
+* Descrition: Divides up the images based on number of threads
+**************************************************************************************************************/
 #include <pthread.h>
 
 typedef struct
