@@ -3,7 +3,7 @@
 *  Class: CPE 2600 121
 *  Description: creates a picture of the Mandelbrot fractal and saves it as a JPEG image.
 *  Author: Jackie Herrick
-*  Date: 11/12/26 
+*  Date: 11/12/26
 *  gcc -o mandel mandel.c  jpegrw -ljpeg
 ****************************************************************************************************************************************/
  
