@@ -1,6 +1,6 @@
 # Lab12
 # By: Jackie Herrick
-# Date: 12/05/26
+# Date: 12/07/26
   # a. A brief overview of your implementation of multiple threads.
     # ThreadData 
       # struct to store the coordinates. When the rows start and end.
@@ -10,7 +10,8 @@
       # creates the threads and executes thread_func()
     #pthread_join() waits for the threads to finish before continuing. 
   # b. The table described above.
-  
+<img width="577" height="233" alt="image" src="https://github.com/user-attachments/assets/c91e718c-eca9-4360-be75-9a63d1881d17" />
+
   # c. A brief discussion of your results. Answer the following questions:
     # i. Which technique seemed to impact runtime more – multithreading or multiprocessing. Why do
     # you think that is?
@@ -19,7 +20,7 @@
       # Multithreading shares the same memory within one process. 
       
     # ii. Was there a “sweet spot” where optimal (minimal) runtime was achieved?
-    
+    	# The sweet spot is 20 Processors and 2 to 5 Threads to get optimal runtime speed ~00:25s
   # d. How to run the program – available command-line options
     # Lab11
       #  gcc Lab11.c -o Lab11 -lm
