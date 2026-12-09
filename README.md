@@ -10,7 +10,8 @@
       # creates the threads and executes thread_func()
     #pthread_join() waits for the threads to finish before continuing. 
   # b. The table described above.
-<img width="577" height="233" alt="image" src="https://github.com/user-attachments/assets/c91e718c-eca9-4360-be75-9a63d1881d17" />
+<img width="577" height="233" alt="image" src="https://github.com/user-attachments/assets/87fc95d4-c0f1-473b-bb04-b084417527fc" />
+
 
   # c. A brief discussion of your results. Answer the following questions:
     # i. Which technique seemed to impact runtime more – multithreading or multiprocessing. Why do
